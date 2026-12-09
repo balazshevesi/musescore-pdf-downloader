@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Score Print",
+  "version": "0.1.0",
+  "description": "Print the pages of an open MuseScore score as one PDF.",
+  "action": { "default_title": "Save score as PDF" },
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [{
+    "matches": ["https://musescore.com/*", "https://www.musescore.com/*"],
+    "js": ["content.js"],
+    "css": ["print.css"]
+  }]
+}
