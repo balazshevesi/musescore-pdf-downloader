@@ -1,0 +1,39 @@
+#score-print-sheets {
+  display: none;
+}
+@page score-print {
+  size: A4;
+  margin: 0;
+}
+@media print {
+  #score-print-controls {
+    display: none !important;
+  }
+  html:has(#score-print-sheets),
+  body:has(> #score-print-sheets) {
+    display: block !important;
+    position: static !important;
+    height: auto !important;
+    overflow: visible !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  body:has(> #score-print-sheets) > :not(#score-print-sheets) {
+    display: none !important;
+  }
+  #score-print-sheets {
+    display: block !important;
+    page: score-print;
+  }
+  #score-print-sheets > img {
+    display: block;
+    width: 210mm;
+    height: 297mm;
+    max-width: none;
+    max-height: none;
+    object-fit: contain;
+  }
+  #score-print-sheets > img + img {
+    break-before: page;
+  }
+}
