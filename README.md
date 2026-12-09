@@ -1,6 +1,4 @@
-# Score Print
-
-Save an open MuseScore score as a PDF in Chrome.
+# MuseScore PDF-downloader
 
 1. Choose **Code → Download ZIP** on GitHub and unzip it.
 2. Open `chrome://extensions` and turn on **Developer mode**.
